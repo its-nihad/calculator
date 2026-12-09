@@ -4,6 +4,4 @@ Matrix is a calculator built with plain HTML, CSS, and JavaScript, with no frame
 
 Click this link to view the project: [https://its-nihad.github.io/calculator/](https://its-nihad.github.io/calculator/)
 
-## License
 
-This project is licensed under the MIT License.
